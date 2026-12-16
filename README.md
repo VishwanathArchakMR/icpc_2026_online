@@ -1,3 +1,9 @@
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/VAMR-ENGINEERING%20PORTFOLIO-0b1528?style=for-the-badge&logo=github&logoColor=55e7d3)](https://github.com/VishwanathArchakMR) [![Project atlas](https://img.shields.io/badge/EXPLORE-PROJECT%20ATLAS-38516c?style=for-the-badge)](https://github.com/VishwanathArchakMR/VishwanathArchakMR/blob/main/PROJECTS.md)
+
+</div>
+
 # ICPC & Huawei Online Challenge: Edge–Cloud Collaborative Scheduler
 
 [![Language: C++](https://img.shields.io/badge/Language-C%2B%2B17%20%2F%20C%2B%2B20-00599C?logo=c%2B%2B)](https://en.cppreference.com/)
